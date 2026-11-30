@@ -11,7 +11,7 @@ import { BROWSER_STORAGE } from './storage';
 })
 export class Loc8rDataService {
 
-  private apiBaseUrl = 'http://localhost:3000/api';
+  private apiBaseUrl = 'https://loc8r-1-zngb.onrender.com/api';
 
   constructor(
     private http: HttpClient,
