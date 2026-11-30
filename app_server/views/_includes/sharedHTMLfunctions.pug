@@ -1,0 +1,14 @@
+mixin outputRating(rating)
+  - for (let i = 1; i <= rating; i++)
+    i.fas.fa-star
+  - for (let i = rating; i < 5; i++)
+    i.far.fa-star
+
+mixin formatDate(dateString)
+  - const targetDate = new Date(dateString);
+  - const monthNames = [ 'January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December' ];
+  - const day = targetDate.getDate();
+  - const month = monthNames[targetDate.getMonth()];
+  - const year = targetDate.getFullYear();
+  - const output = `${day} ${month} ${year}`;
+  = output

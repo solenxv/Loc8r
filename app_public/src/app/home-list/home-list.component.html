@@ -1,0 +1,15 @@
+<div *ngFor="let location of locations" class="card">
+  <div class="card-block">
+    <h4>
+      <a href="/location/{{ location._id }}">{{ location.name }}</a>
+      <small> 
+        <i *ngFor="let star of [1,2,3,4,5]" class="fa{{ star <= location.rating ? 's' : 'r' }} fa-star"></i>
+      </small>
+      <span class="badge badge-pill badge-default float-right">{{ location.distance | distance }}</span>
+    </h4>
+    <p class="address">{{ location.address }}</p>
+    <div class="facilities">
+      <span *ngFor="let facility of location.facilities" class="badge badge-warning">{{ facility }}</span>
+    </div>
+  </div>
+</div>

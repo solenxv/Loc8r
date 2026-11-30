@@ -1,0 +1,25 @@
+:host {
+  display: block;
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.card-block h4 a {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+  font-family: 'Pacifico', cursive, Georgia, 'Times New Roman', serif !important;
+  font-weight: normal !important;
+}
+
+.card-block h4 a:hover,
+.card-block h4 a:visited,
+.card-block h4 a:active {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+}
+
+.badge-default {
+  float: right !important;
+  background-color: #d9534f !important;
+  color: #ffffff !important;
+}
