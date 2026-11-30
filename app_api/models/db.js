@@ -1,6 +1,9 @@
 const mongoose = require('mongoose');
 
-const dbURI = 'mongodb://localhost:27017/Loc8r';
+const dbURI =
+  process.env.MONGODB_URI ||
+  'mongodb+srv://solenxv:Tacojava22@cluster0.zep9a2a.mongodb.net/Loc8r?retryWrites=true&w=majority';
+
 mongoose.connect(dbURI);
 
 mongoose.connection.on('connected', () => {
