@@ -17,7 +17,7 @@ export class HomeListComponent implements OnInit {
     this.loc8rDataService
       .getLocations()
       .then(foundLocations => {
-        this.locations = foundLocations.filter(loc => loc.name.includes('2026810101'));
+        this.locations = foundLocations;
       });
   }
 
