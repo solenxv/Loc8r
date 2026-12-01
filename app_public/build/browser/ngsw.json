@@ -1,0 +1,69 @@
+{
+  "configVersion": 1,
+  "timestamp": 1796134047727,
+  "index": "/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/index.html",
+        "/main-CIVKFJUN.js",
+        "/polyfills-FFHMD2TL.js",
+        "/styles-AJLYL2N7.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/assets/images/map.png",
+        "/assets/webfonts/fa-brands-400.woff2",
+        "/assets/webfonts/fa-regular-400.woff2",
+        "/assets/webfonts/fa-solid-900.woff2",
+        "/assets/webfonts/fa-v4compatibility.woff2"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [],
+  "hashTable": {
+    "/assets/images/map.png": "a6021ffb9ab8c235c3413d1553dacb6d3590d52d",
+    "/assets/webfonts/fa-brands-400.woff2": "62351debfe99cebcfcde3543b2d4e5a62c1a41a7",
+    "/assets/webfonts/fa-regular-400.woff2": "a7406899fde6a234140ccbb5b30ad3459fa0c968",
+    "/assets/webfonts/fa-solid-900.woff2": "594b2441e7fab230828616d89c98b2a53d53cf8e",
+    "/assets/webfonts/fa-v4compatibility.woff2": "15dc3936f7fa2504809c50195856f9c28e48ac22",
+    "/index.html": "7d85868f8fe8d73aa7528134ace6855eba310d4b",
+    "/main-CIVKFJUN.js": "f7c363a003042e740a7588cf7d2f8c31acd68f38",
+    "/polyfills-FFHMD2TL.js": "f49b49a155bc7d192db62a4c15d0a612b460a667",
+    "/styles-AJLYL2N7.css": "9c59f1e76a0f0da09f77b5ab84b64ee0333e241f"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "performance"
+}
