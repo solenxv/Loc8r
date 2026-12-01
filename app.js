@@ -19,18 +19,21 @@ app.use(logger('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
-app.use(express.static(path.join(__dirname, 'public')));
-app.use(express.static(path.join(__dirname, 'app_public', 'build', 'browser')));
 app.use(passport.initialize());
 
-app.use('/', indexRouter);
 app.use('/api', apiRouter);
 
-app.use((req, res, next) => {
+const angularBuildPath = path.join(__dirname, 'app_public', 'build', 'browser');
+app.use(express.static(angularBuildPath));
+app.use(express.static(path.join(__dirname, 'public')));
+
+app.use('/', indexRouter);
+
+app.get('*', (req, res, next) => {
   if (req.path.startsWith('/api')) {
     return next();
   }
-  res.sendFile(path.join(__dirname, 'app_public', 'build', 'browser', 'index.html'));
+  res.sendFile(path.join(angularBuildPath, 'index.html'));
 });
 
 app.use((req, res, next) => {
