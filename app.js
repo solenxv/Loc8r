@@ -8,7 +8,6 @@ require('./app_api/models/db');
 require('./app_api/config/passport');
 
 const indexRouter = require('./app_server/routes/index');
-const usersRouter = require('./app_server/routes/users');
 const apiRouter = require('./app_api/routes/index');
 
 const app = express();
@@ -25,7 +24,6 @@ app.use(express.static(path.join(__dirname, 'app_public', 'build', 'browser')));
 app.use(passport.initialize());
 
 app.use('/', indexRouter);
-app.use('/users', usersRouter);
 app.use('/api', apiRouter);
 
 app.use((req, res, next) => {
