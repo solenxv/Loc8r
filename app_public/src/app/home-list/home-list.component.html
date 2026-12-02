@@ -1,7 +1,8 @@
+<div class="error">{{ message }}</div>
 <div *ngFor="let location of locations" class="card">
   <div class="card-block">
     <h4>
-      <a href="/location/{{ location._id }}">{{ location.name }}</a>
+      <a routerLink="/location/{{ location._id }}">{{ location.name }}</a>
       <small> 
         <i *ngFor="let star of [1,2,3,4,5]" class="fa{{ star <= location.rating ? 's' : 'r' }} fa-star"></i>
       </small>

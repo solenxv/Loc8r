@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+
 import { LocationDetailsComponent } from './location-details.component';
 
 describe('LocationDetailsComponent', () => {
@@ -7,7 +8,7 @@ describe('LocationDetailsComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ LocationDetailsComponent ]
+      declarations: [LocationDetailsComponent]
     })
     .compileComponents();
 

@@ -175,21 +175,8 @@ footer {
   padding-top: 15px;
   color: #fff;
 }
-
-.btn-primary,
-.btn-primary:focus {
-  background-color: #ad1d28;
-  border-color: #911821;
-  color: #fff;
-}
-
-.btn-primary:hover,
-.btn-primary:active {
-  background-color: #911821;
-  border-color: #7a131b;
-  color: #fff;
-}
-
-.btn.float-right {
-  float: right;
-}
+/* Bootstrap 3 has no flex utilities used by the Angular navbar markup */
+.d-flex { display: flex !important; }
+.align-items-center { align-items: center !important; }
+.navbar .nav-link { padding: 0 15px; }
+.navbar-nav { margin: 0; }

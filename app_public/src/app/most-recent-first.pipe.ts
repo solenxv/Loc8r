@@ -1,5 +1,5 @@
 import { Pipe, PipeTransform } from '@angular/core';
-import { Review } from './location';
+import { Review } from './home-list/home-list.component';
 
 @Pipe({
   name: 'mostRecentFirst'
@@ -7,15 +7,9 @@ import { Review } from './location';
 export class MostRecentFirstPipe implements PipeTransform {
 
   private compare(a: Review, b: Review): number {
-    const createdOnA = a.createdOn ? new Date(a.createdOn).getTime() : Number.MAX_SAFE_INTEGER;
-    const createdOnB = b.createdOn ? new Date(b.createdOn).getTime() : Number.MAX_SAFE_INTEGER;
-    if (createdOnA < createdOnB) {
-      return 1;
-    } else if (createdOnA > createdOnB) {
-      return -1;
-    } else {
-      return 0;
-    }
+    const createdOnA = new Date(a.createdOn).getTime();
+    const createdOnB = new Date(b.createdOn).getTime();
+    return createdOnA > createdOnB ? -1 : 1;
   }
 
   transform(reviews: Review[]): Review[] {
@@ -24,4 +18,5 @@ export class MostRecentFirstPipe implements PipeTransform {
     }
     return [];
   }
+
 }

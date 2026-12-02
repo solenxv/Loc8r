@@ -4,7 +4,9 @@ import { Pipe, PipeTransform } from '@angular/core';
   name: 'htmlLineBreaks'
 })
 export class HtmlLineBreaksPipe implements PipeTransform {
+
   transform(text: string): string {
-    return text ? text.replace(/\n/g, '<br>') : '';
+    return text.replace(/\n/g, '<br>');
   }
+
 }

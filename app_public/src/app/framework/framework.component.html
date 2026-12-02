@@ -1,24 +1,10 @@
-<nav class="navbar fixed-top navbar-expand-sm navbar-light">
-  <div class="container">
-    <a routerLink="" class="navbar-brand">Loc8r</a>
-    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarMain">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div id="navbarMain" class="navbar-collapse collapse">
-      <ul class="navbar-nav mr-auto">
-        <li class="nav-item">
-          <a routerLink="about" routerLinkActive="active" class="nav-link">About</a>
-        </li>
-      </ul>
-      <ul class="navbar-nav ms-auto">
-        <li class="nav-item" routerLinkActive="active">
-          <a routerLink="login" class="nav-link" *ngIf="!isLoggedIn()">Sign in</a>
-        </li>
-        <li class="nav-item" routerLinkActive="active" *ngIf="isLoggedIn()">
-          <a class="nav-link" role="button">{{ getUsername() }}</a>
-        </li>
-        <li class="nav-item" routerLinkActive="active" *ngIf="isLoggedIn()">
-          <a class="nav-link" (click)="doLogout()">Logout</a>
+<nav class="navbar fixed-top navbar-expand-md navbar-light">
+  <div class="container d-flex align-items-center">
+    <a routerLink="" class="navbar-brand mr-3 mb-0">Loc8r</a>
+    <div id="navbarMain" class="navbar-collapse collapse show">
+      <ul class="navbar-nav mr-auto list-unstyled m-0 p-0 d-flex align-items-center">
+        <li class="nav-item d-flex align-items-center">
+          <a routerLink="about" routerLinkActive="active" class="nav-link py-0 my-0 align-self-center">About</a>
         </li>
       </ul>
     </div>

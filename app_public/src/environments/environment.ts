@@ -1,4 +1,5 @@
+// Production build (Netlify): put the Render API URL here, e.g. https://YOUR-API.onrender.com/api
 export const environment = {
-  apiBaseUrl: 'http://localhost:3000/api',
-  production: false
+  production: true,
+  apiBaseUrl: 'https://YOUR-API.onrender.com/api'
 };
